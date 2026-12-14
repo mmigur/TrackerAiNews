@@ -1,0 +1,31 @@
+{
+  "name": "tracker-ai-news",
+  "description": "Telegram bot that tracks AI, startups, biotech, cybersec, igaming, and VC news",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@chat-adapter/state-memory": "^4.48.0",
+    "@chat-adapter/state-redis": "latest",
+    "@chat-adapter/telegram": "latest",
+    "@vercel/blob": "^2.9.0",
+    "chat": "latest",
+    "next": "^16.2.3",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "redis": "^6.4.0",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vercel/config": "^0.16.0",
+    "typescript": "^6.0.2"
+  }
+}
