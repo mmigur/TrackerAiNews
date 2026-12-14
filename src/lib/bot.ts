@@ -12,7 +12,7 @@ export function getBot() {
   if (bot) return bot;
 
   bot = new Chat({
-    userName: process.env.BOT_USERNAME ?? "tracker-ai-news",
+    userName: process.env.BOT_USERNAME ?? "trackerainews_bot",
     adapters: {
       telegram: createTelegramAdapter({
         longMessages: "split",
